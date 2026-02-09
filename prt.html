@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virtual Assistant Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1f7a8c;
+      --secondary: #022b3a;
+      --accent: #e1ecf4;
+      --bg: #f8fafc;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: #333;
+      line-height: 1.75;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      padding: 4.5rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 0.3rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    header h3 {
+      font-weight: 400;
+      margin-top: 0;
+    }
+
+    header p {
+      max-width: 720px;
+      margin: 1rem auto 2rem;
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--secondary);
+      padding: 0.75rem 1.6rem;
+      border-radius: 30px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 4rem 1.5rem;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--secondary);
+      font-size: 2.1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 1.8rem;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+    }
+
+    ul { padding-left: 1.2rem; }
+
+    .highlight {
+      background: var(--accent);
+      border-radius: 16px;
+      padding: 2.5rem;
+    }
+
+    .cta {
+      background: var(--secondary);
+      color: #fff;
+      text-align: center;
+      padding: 4rem 1.5rem;
+    }
+
+    .cta h2 { color: #fff; }
+
+    .cta p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.15rem;
+    }
+
+    .contact-form {
+      max-width: 700px;
+      margin: 2rem auto 0;
+      background: #fff;
+      padding: 2.5rem;
+      border-radius: 16px;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.9rem 1rem;
+      margin-bottom: 1rem;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+    }
+
+    .contact-form button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 0.8rem 2rem;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      background: #011c27;
+      color: #fff;
+    }
+
+      
+    .contact-icons {
+      margin-top: 1.5rem;
+      font-size: 1.05rem;
+    }
+
+    .contact-icons p {
+      margin: 0.6rem 0;
+    }
+
+    .contact-icons i {
+      color: #ffffff;
+      margin-right: 10px;
+      font-size: 1.1rem;
+    }
+
+    .contact-icons a {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h1>Harold Jay</h1>
+  <h3>Virtual Assistant</h3>
+  <p>Reliable virtual support helping businesses stay organized, efficient, and productive.</p>
+  <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="highlight">
+    <p>I am an aspiring Virtual Assistant with strong computer literacy and proficiency in MS Office applications. While I may not have formal work experience yet, but i am curently volunteering in our organization that's why I have these skills and I am eager to apply my skills to support businesses with administrative tasks, data entry, and office management. I am committed to learning quickly, adapting to new tools, and delivering accurate and reliable work.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills & Expertise</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Virtual Assistance</h3>
+      <ul>
+        <li>Calendar & schedule management</li>
+        <li>Email handling & inbox organization</li>
+        <li>Task coordination</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Data Entry</h3>
+      <ul>
+        <li>Fast and accurate typing</li>
+        <li>Database & record management</li>
+        <li>Spreadsheet updates</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>MS Office</h3>
+      <ul>
+        <li>Word – professional documents</li>
+        <li>Excel – formulas, reports, analysis</li>
+        <li>PowerPoint – presentations</li>
+        <li>Outlook – email & scheduling</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Communication & Tech</h3>
+      <ul>
+        <li>Clear written & verbal English</li>
+        <li>File organization</li>
+        <li>Online research & troubleshooting</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Here was I can contribute</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Data Entry & Reports</h3>
+      <p>Maintained inventory spreadsheets and generated monthly performance reports using formulas and pivot tables.</p>
+    </div>
+    <div class="card">
+      <h3>Virtual Assistance</h3>
+      <p>Managed email inboxes, responded to client inquiries, and scheduled meetings across time zones.</p>
+    </div>
+    <div class="card">
+      <h3>Document Preparation</h3>
+      <p>Formatted professional reports and designed PowerPoint presentations for meetings and client pitches.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Strengths</h2>
+  <div class="grid">
+    <div class="card">Detail-oriented & highly organized</div>
+    <div class="card">Reliable and deadline-driven</div>
+    <div class="card">Quick learner & adaptable</div>
+    <div class="card">Committed to quality results</div>
+  </div>
+</section>
+
+<section id="contact" class="cta">
+  <h2>Contact Me</h2>
+  <p>
+    I am currently available for full-time or part-time remote work. If you are looking for a reliable and detail-oriented Virtual Assistant to support your business, feel free to reach out.
+  </p>
+
+  <div class="contact-icons">
+    <p>
+      <i class="fas fa-envelope"></i>
+      <a>hjsantos.0130@gmail.com</a> <br>
+      <i class="fas fa-message"></i>
+        09568945792
+    </p>
+    
+  </div>
+</section>
+
+<footer>
+  © 2026 Harold Jay · Virtual Assistant Portfolio
+</footer>
+
+</body>
+</html>
